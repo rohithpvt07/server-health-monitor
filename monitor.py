@@ -7,8 +7,8 @@ from datetime import datetime
 
 import psutil
 
-LIMIT = float(os.getenv("LIMIT", "80"))        # alert above this percentage
-INTERVAL = int(os.getenv("INTERVAL", "5"))     # seconds between checks
+LIMIT = float(os.getenv("LIMIT", "80"))        
+INTERVAL = int(os.getenv("INTERVAL", "5"))     
 DB = os.getenv("DB", "data/health.db")
 
 
